@@ -10,6 +10,7 @@ void setup() {
   int result = myFunction(2, 3);
   Serial.println("bonjour connasse");
   init_connection();
+  prim_request();
 }
 
 void loop() {
